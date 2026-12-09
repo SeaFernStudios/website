@@ -43,27 +43,37 @@
       <h2 class="section-title">Devlog</h2>
 
       <!--
-        NEW POST:
-        1. Copy docknation/devlog/_template.html to docknation/devlog/<slug>/index.html
-        2. Add a <li class="post-card"> at the TOP of the list below (newest first)
-        
-        <li class="post-card">
-          <a href="/docknation/devlog/SLUG/">
-            <time datetime="YYYY-MM-DD">D Month YYYY</time>
-            <h3>Post title</h3>
-            <p>One or two lines teaser.</p>
-          </a>
-        </li>
+        NEW POST: copy this block to the TOP of the list below (newest first).
+        Images go in docknation/devlog/<slug>/; give the gallery 2 to 4 screenshots
+        (add class="pixel" to pixel-art images so they scale up crisp).
+
+        <article class="post" id="SLUG">
+          <time class="post-meta" datetime="YYYY-MM-DD">D Month YYYY</time>
+          <h3><a href="#SLUG">Post title</a></h3>
+          <div class="content">
+            <p>Text.</p>
+          </div>
+          <div class="gallery">
+            <a href="devlog/SLUG/image.png" target="_blank"><img src="devlog/SLUG/image.png" alt="Description" loading="lazy" /></a>
+          </div>
+        </article>
       -->
-      <ol class="posts">
-        <li class="post-card">
-          <a href="/docknation/devlog/01-hello/">
-            <time datetime="2026-12-09">9 December 2026</time>
-            <h3>Hello, I'm SeaFern</h3>
-            <p>Who is behind Dock Nation, and how script-generated art finally got the ships on the water.</p>
-          </a>
-        </li>
-      </ol>
+      <div class="posts">
+        <article class="post" id="01-hello">
+          <time class="post-meta" datetime="2026-12-09">9 December 2026</time>
+          <h3><a href="#01-hello">Hello, I'm SeaFern</a></h3>
+          <div class="content">
+            <p>Hi, I'm SeaFern, the solo developer of Dock Nation. I've been building this game on and off for several years now. For me the biggest hurdle has always been the graphics. That's why the things I've made in the past have mostly been mods, websites, business apps and game concepts that never went anywhere. I'm also employed full time in a non-IT profession, and one of my two kids has a physical disability, so every hour of programming comes out of my gaming time.</p>
+            <p>But this summer, the breakthroughs in AI opened up a whole new ballgame. Gone are the days that implementing a new functionality cost me days, but more importantly: hello to script-generated art! It started out with asking the AI for a placeholder ship when coding my navigation routines, but as I soon found out, I could just as well give the assets more and more detail and incrementally improve them. Yes, it's still AI generated, but in another way: in a more directly steered form, and at the same time readily available with hooks for the code to work with.</p>
+          </div>
+          <div class="gallery">
+            <a href="devlog/01-hello/01-first-script-ships.png" target="_blank"><img class="pixel" src="devlog/01-hello/01-first-script-ships.png" alt="The first pixel-art ships drawn by script, October 2026" loading="lazy" /></a>
+            <a href="devlog/01-hello/02-first-3d-ships.png" target="_blank"><img class="pixel" src="devlog/01-hello/02-first-3d-ships.png" alt="The first 3D container ships, October 2026" loading="lazy" /></a>
+            <a href="devlog/01-hello/03-preview-render-now.png" target="_blank"><img class="pixel" src="devlog/01-hello/03-preview-render-now.png" alt="A container ship in the model preview renderer, December 2026" loading="lazy" /></a>
+            <a href="devlog/01-hello/04-in-game-now.jpg" target="_blank"><img src="devlog/01-hello/04-in-game-now.jpg" alt="A Holland-Atlantica Lijn container ship in game, December 2026" loading="lazy" /></a>
+          </div>
+        </article>
+      </div>
     </main>
 
     <footer>
