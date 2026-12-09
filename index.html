@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="SeaFern Studios – independent game studio. Currently working on a port tycoon game." />
+  <meta name="description" content="SeaFern Studios – independent game studio. Currently working on Dock Nation, a port tycoon game." />
   <title>SeaFern Studios</title>
 
   <!-- favicon -->
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.seafernstudios.com/" />
   <meta property="og:title" content="SeaFern Studios" />
-  <meta property="og:description" content="Independent game studio. Currently working on a port tycoon game." />
+  <meta property="og:description" content="Independent game studio. Currently working on Dock Nation, a port tycoon game." />
   <meta property="og:image" content="https://www.seafernstudios.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -90,6 +90,21 @@
       letter-spacing: -0.02em;
     }
 
+    .project-link {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .project-link span {
+      display: inline-block;
+      color: var(--mint);
+      transition: transform 0.15s;
+    }
+
+    .project-link:hover { color: var(--mint); }
+    .project-link:hover span { transform: translateX(4px); }
+
     .project .tag {
       display: inline-block;
       margin-bottom: 18px;
@@ -127,11 +142,12 @@
       background: #16232f;
     }
 
-    .screen svg {
+    .screen .game-logo {
       position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
+      left: 15%;
+      top: 12%;
+      width: 70%;
+      height: auto;
     }
 
     /* the not-yet-loaded part of the logo */
@@ -139,7 +155,7 @@
       position: absolute;
       left: 0;
       right: 0;
-      top: 40%;
+      top: 46%;
       bottom: 0;
       background: #16232f;
     }
@@ -310,26 +326,8 @@
         <div class="computer" aria-hidden="true">
           <div class="monitor">
             <div class="screen">
-              <!-- game logo: only the top part has "loaded" so far -->
-              <svg viewBox="0 0 1200 600">
-                <g transform="translate(0,10)">
-                  <rect x="165" y="320" width="92" height="18" fill="#e8a33d"/>
-                  <rect x="148" y="278" width="28" height="34" fill="#404246"/>
-                  <rect x="174" y="250" width="82" height="70" fill="#e8a33d"/>
-                  <rect x="190" y="266" width="26" height="18" fill="#243446"/>
-                  <rect x="170" y="242" width="90" height="10" fill="#5f6870"/>
-                  <line x1="215" y1="244" x2="215" y2="188" stroke="#e8a33d" stroke-width="10"/>
-                  <polygon points="236,262 762,130 762,148 242,284" fill="#e8a33d"/>
-                  <line x1="320" y1="243" x2="350" y2="251" stroke="#16232f" stroke-width="4"/>
-                  <line x1="440" y1="213" x2="470" y2="221" stroke="#16232f" stroke-width="4"/>
-                  <line x1="560" y1="183" x2="590" y2="191" stroke="#16232f" stroke-width="4"/>
-                  <line x1="680" y1="153" x2="710" y2="161" stroke="#16232f" stroke-width="4"/>
-                  <line x1="215" y1="190" x2="760" y2="134" stroke="#9aa3ab" stroke-width="4"/>
-                  <line x1="758" y1="148" x2="758" y2="170" stroke="#9aa3ab" stroke-width="3"/>
-                  <rect x="747" y="170" width="22" height="20" fill="#5f6870"/>
-                  <path d="M758 190 v8 a10 10 0 1 1 -10 10" fill="none" stroke="#9aa3ab" stroke-width="5"/>
-                </g>
-              </svg>
+              <!-- game logo: only the DOCK half has "loaded" so far -->
+              <img class="game-logo" src="/assets/docknation/dock-nation-logo.svg" alt="" />
               <div class="unloaded">
                 <div class="loading">
                   LOADING…
@@ -343,7 +341,7 @@
         </div>
 
         <div>
-          <h3>Coming soon</h3>
+          <h3><a class="project-link" href="/docknation/">Dock Nation <span aria-hidden="true">→</span></a></h3>
           <span class="tag">In development</span>
           <p>A port tycoon game. Start with a single crane on a small quay and grow it into a world-class harbour.</p>
         </div>

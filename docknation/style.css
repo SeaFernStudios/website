@@ -1,0 +1,276 @@
+/* Shared styles for /docknation/ and its devlog posts */
+:root {
+  /* colours from DockNation docs/stijl/tokens.json */
+  --bg: #16232f;        /* ui-panel */
+  --bg-deep: #0f1a24;   /* ui-panel-sunken */
+  --raised: #1f3040;    /* ui-panel-raised */
+  --ink: #eef2f4;       /* ui-ink */
+  --muted: #a3b3bf;     /* ui-ink-muted */
+  --faint: #8396a8;     /* ui-ink-faint */
+  --accent: #f29a2e;    /* accent (harbour orange) */
+  --accent-ink: #1a1206;
+  --line: #2c4255;      /* ui-border */
+  --line-strong: #62809a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Barlow, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); }
+
+.wrap {
+  width: min(1040px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.narrow {
+  width: min(720px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar a {
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.topbar a:hover { color: var(--accent); }
+
+.topbar .home {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  font-size: 1rem;
+}
+
+.topbar .home img { width: 28px; height: 28px; }
+.topbar .home b { font-family: Manrope, Barlow, sans-serif; font-weight: 800; }
+.topbar .home span { color: #8fd6c4; } /* SeaFern mint: the studio mark keeps its own colours */
+
+/* ---------- Game hero ---------- */
+.hero {
+  padding: 80px 0 64px;
+  text-align: center;
+}
+
+.hero h1 { margin: 0 0 28px; }
+
+.hero h1 img {
+  display: block;
+  width: min(520px, 88%);
+  height: auto;
+  margin: 0 auto;
+}
+
+.tag {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 5px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 99px;
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero p {
+  max-width: 560px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* ---------- Devlog list ---------- */
+.devlog {
+  padding: 48px 0 90px;
+  border-top: 1px solid var(--line);
+}
+
+.section-title {
+  margin: 0 0 36px;
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+.posts {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.post-card a {
+  display: block;
+  padding: 24px 28px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--raised);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.post-card a:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.post-card time,
+.post-meta {
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.post-card h3 {
+  margin: 8px 0 8px;
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.post-card p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.empty {
+  padding: 36px 28px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.7;
+}
+
+/* ---------- Single post ---------- */
+.post {
+  padding: 56px 0 90px;
+}
+
+.post h1 {
+  margin: 10px 0 28px;
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.post .content {
+  color: #dde4e9;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.post .content h2 {
+  margin: 2.2em 0 0.6em;
+  color: var(--ink);
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.post .content img,
+.post .content video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.8em auto;
+  border-radius: 10px;
+}
+
+.post .content figure { margin: 1.8em 0; }
+.post .content figure img { margin: 0 auto; }
+.post .content figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.post .content blockquote {
+  margin: 1.6em 0;
+  padding: 4px 0 4px 20px;
+  border-left: 3px solid var(--accent);
+  color: var(--muted);
+}
+
+.post .content code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--bg-deep);
+  font-size: 0.9em;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 48px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+.back:hover { color: var(--accent); }
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 24px 0 36px;
+  border-top: 1px solid var(--line);
+  color: #6f8c99;
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+footer .links {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin-bottom: 14px;
+}
+
+footer .links a {
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+footer .links a:hover { color: var(--accent); }
+
+@media (max-width: 760px) {
+  .hero { padding: 56px 0 44px; }
+  .post-card a { padding: 20px; }
+}
