@@ -212,6 +212,7 @@ a { color: var(--accent); }
 }
 
 .post .content figure { margin: 1.8em 0; }
+.post .content img.pixel { width: 100%; image-rendering: pixelated; } /* pixel-art shots: scale up crisp */
 .post .content figure img { margin: 0 auto; }
 .post .content figcaption {
   margin-top: 8px;
