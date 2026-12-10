@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Dock Nation – a port tycoon game by SeaFern Studios. Follow development in the devlog." />
-  <title>Dock Nation – Devlog | SeaFern Studios</title>
+  <meta name="description" content="Dock Nation is a port tycoon game by SeaFern Studios: start with a single crane on a small quay and grow it into a world-class harbour. Follow development in the devlog." />
+  <title>Dock Nation – Port Tycoon Game | SeaFern Studios</title>
+  <link rel="canonical" href="https://www.seafernstudios.com/docknation/" />
 
   <link rel="icon" href="/assets/logo/seafern-icoon-avatar.svg" type="image/svg+xml" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -12,13 +13,50 @@
   <meta name="theme-color" content="#16232f" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SeaFern Studios" />
   <meta property="og:url" content="https://www.seafernstudios.com/docknation/" />
-  <meta property="og:title" content="Dock Nation – Devlog" />
-  <meta property="og:description" content="A port tycoon game by SeaFern Studios. Follow development in the devlog." />
+  <meta property="og:title" content="Dock Nation – Port Tycoon Game" />
+  <meta property="og:description" content="A port tycoon game by SeaFern Studios. Start with a single crane on a small quay and grow it into a world-class harbour." />
   <meta property="og:image" content="https://www.seafernstudios.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- structured data for search engines: the game, its studio and the devlog -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "VideoGame",
+        "@id": "https://www.seafernstudios.com/docknation/#game",
+        "name": "Dock Nation",
+        "url": "https://www.seafernstudios.com/docknation/",
+        "description": "A port tycoon game. Start with a single crane on a small quay and grow it into a world-class harbour.",
+        "genre": ["Simulation", "Tycoon", "Management"],
+        "image": "https://www.seafernstudios.com/assets/og-image.png",
+        "inLanguage": "en",
+        "author": { "@id": "https://www.seafernstudios.com/#studio" },
+        "publisher": { "@id": "https://www.seafernstudios.com/#studio" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.seafernstudios.com/#studio",
+        "name": "SeaFern Studios",
+        "url": "https://www.seafernstudios.com/"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Hello, I'm SeaFern",
+        "url": "https://www.seafernstudios.com/docknation/#01-hello",
+        "datePublished": "2026-12-09",
+        "image": "https://www.seafernstudios.com/docknation/devlog/01-hello/04-in-game-now.jpg",
+        "author": { "@id": "https://www.seafernstudios.com/#studio" },
+        "about": { "@id": "https://www.seafernstudios.com/docknation/#game" }
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,6 +84,8 @@
         NEW POST: copy this block to the TOP of the list below (newest first).
         Images go in docknation/devlog/<slug>/; give the gallery 2 to 4 screenshots
         (add class="pixel" to pixel-art images so they scale up crisp).
+        For search engines: add a matching "BlogPosting" to the JSON-LD in <head>
+        and set <lastmod> for /docknation/ in /sitemap.xml to the post date.
 
         <article class="post" id="SLUG">
           <time class="post-meta" datetime="YYYY-MM-DD">D Month YYYY</time>
