@@ -235,6 +235,13 @@ footer .links a {
 
 footer .links a:hover { color: var(--accent); }
 
+footer .mail {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  user-select: all;
+}
+
 @media (max-width: 760px) {
   .hero { padding: 56px 0 44px; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
